@@ -1,6 +1,6 @@
 Tech projects
 * [CoronaTrace](https://corona-trace.github.io/)
-* MIT Media Lab group:
+* MIT Media Lab group
 ..* [PrivateKit white paper](https://arxiv.org/pdf/2003.08567.pdf)
 
 Data on local responses: 
