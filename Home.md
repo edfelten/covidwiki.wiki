@@ -1,7 +1,7 @@
 Tech projects
 * [CoronaTrace](https://corona-trace.github.io/)
 * MIT Media Lab group:
-** [PrivateKit white paper](https://arxiv.org/pdf/2003.08567.pdf)
+..* [PrivateKit white paper](https://arxiv.org/pdf/2003.08567.pdf)
 
 Data on local responses: 
 * [State legislative responses (from FiscalNote)](https://coronavirus.fiscalnote.com/?_ga=2.206776595.1841844202.1585509164-399137817.1585509164)
