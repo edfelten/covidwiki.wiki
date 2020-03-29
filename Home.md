@@ -1,3 +1,6 @@
+Tech projects
+* [CoronaTrace](https://corona-trace.github.io/)
+
 Data on local responses: 
 * [State legislative responses (from FiscalNote)](https://coronavirus.fiscalnote.com/?_ga=2.206776595.1841844202.1585509164-399137817.1585509164)
 * [National League of Cities local actions database](https://docs.google.com/spreadsheets/d/1L818a9s6jVTeVVlGX76z1OfW_eH--VIm0UvYR55EWA8/edit#gid=1765994734)
