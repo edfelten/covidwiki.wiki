@@ -8,6 +8,9 @@ Tech projects
 Analysis and policy
 * [National Coronavirus Response: A Roadmap to Reopening (Scott Gottlieb / AEI)](https://www.aei.org/research-products/report/national-coronavirus-response-a-road-map-to-reopening/)
 
+Explainers
+* [Basic terminology (Vox.com)](https://www.vox.com/science-and-health/2020/3/27/21190774/ventilator-respirator-quarantine-isolation-definitions-covid-19-pandemic-terms)
+
 [Data science resources](https://www.academicdatascience.org/covid)
 
 Data on local responses: 
