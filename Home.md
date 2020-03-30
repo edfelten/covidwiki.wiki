@@ -5,9 +5,7 @@ Tech projects
 * [Israel's Ministry of Health's COVID-19 Exposure Prevention App](https://github.com/MohGovIL/hamagen-react-native)
    * [explanatory blog post](https://medium.com/proferosec-osm/hamagen-application-fighiting-the-corona-virus-4ecf55eb4f7c)
 * [TraceTogether, from Singapore Health Ministry](https://www.tracetogether.gov.sg/)
-
-Technical analysis
-* [Vanessa Teague on how to adopt TraceTogether for better privacy](https://github.com/vteague/contactTracing)
+   * [Vanessa Teague on how to adopt TraceTogether for better privacy](https://github.com/vteague/contactTracing)
 
 Analysis and policy
 * [National Coronavirus Response: A Roadmap to Reopening (Scott Gottlieb / AEI)](https://www.aei.org/research-products/report/national-coronavirus-response-a-road-map-to-reopening/)
