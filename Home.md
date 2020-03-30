@@ -3,6 +3,7 @@ Tech projects
 * MIT Media Lab group
    * [PrivateKit white paper](https://arxiv.org/pdf/2003.08567.pdf)
 * [Israel's Ministry of Health's COVID-19 Exposure Prevention App](https://github.com/MohGovIL/hamagen-react-native)
+   * [explanatory blog post](https://medium.com/proferosec-osm/hamagen-application-fighiting-the-corona-virus-4ecf55eb4f7c)
 * [TraceTogether, from Singapore Health Ministry](https://www.tracetogether.gov.sg/)
 
 Technical analysis
