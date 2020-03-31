@@ -9,6 +9,7 @@ Tech projects
 
 Analysis and policy
 * [National Coronavirus Response: A Roadmap to Reopening (Scott Gottlieb / AEI)](https://www.aei.org/research-products/report/national-coronavirus-response-a-road-map-to-reopening/)
+* [Policy forum - COVID-19 containment by herd protection (Oxford)](https://github.com/BDI-pathogens/covid-19_instant_tracing/blob/master/Policy%20forum%20-%20COVID-19%20containment%20by%20herd%20protection.pdf)
 
 CS research
 * [Privacy-conscious contact tracing (Jaap-Henk Hoepman)](https://blog.xot.nl/2020/03/25/hansel-and-gretel-and-the-virus-privacy-conscious-contact-tracing/)
