@@ -10,6 +10,9 @@ Tech projects
 Analysis and policy
 * [National Coronavirus Response: A Roadmap to Reopening (Scott Gottlieb / AEI)](https://www.aei.org/research-products/report/national-coronavirus-response-a-road-map-to-reopening/)
 
+CS research
+* [Privacy-conscious contact tracing (Jaap-Henk Hoepman)](https://blog.xot.nl/2020/03/25/hansel-and-gretel-and-the-virus-privacy-conscious-contact-tracing/)
+
 Resources and Explainers
 * [Covid-19 privacy resources (Future of Privacy Forum)](https://sites.google.com/fpf.org/covid-19-privacy-resources)
 * [Basic terminology (Vox.com)](https://www.vox.com/science-and-health/2020/3/27/21190774/ventilator-respirator-quarantine-isolation-definitions-covid-19-pandemic-terms)
